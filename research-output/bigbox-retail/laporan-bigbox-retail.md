@@ -12,10 +12,11 @@
 2. [Konteks: Experience, Sosialisasi, dan Third Place](#2-konteks-experience-sosialisasi-dan-third-place)
 3. [Scorecard: Bigbox Mana yang Masih Menang?](#3-scorecard-bigbox-mana-yang-masih-menang)
 4. [Studi Kasus (8)](#4-studi-kasus)
-5. [Pola Lintas Kasus: 8 Tuas Strategi](#5-pola-lintas-kasus-8-tuas-strategi)
-6. [Playbook: Bigbox Rumah Tangga dengan Frekuensi Kunjungan Rendah](#6-playbook-bigbox-rumah-tangga-dengan-frekuensi-kunjungan-rendah)
-7. [Risiko, Jebakan, dan Batasan Data](#7-risiko-jebakan-dan-batasan-data)
-8. [Sumber](#8-sumber)
+5. [Studi Kasus Tambahan: Bigbox Jepang](#5-studi-kasus-tambahan-bigbox-jepang)
+6. [Pola Lintas Kasus: 8 Tuas Strategi](#6-pola-lintas-kasus-8-tuas-strategi)
+7. [Playbook: Bigbox Rumah Tangga dengan Frekuensi Kunjungan Rendah](#7-playbook-bigbox-rumah-tangga-dengan-frekuensi-kunjungan-rendah)
+8. [Risiko, Jebakan, dan Batasan Data](#8-risiko-jebakan-dan-batasan-data)
+9. [Sumber](#9-sumber)
 
 ---
 
@@ -28,6 +29,7 @@
 - **Traffic naik, penjualan tertekan:** IKEA. Kunjungan toko naik 5 tahun berturut-turut (915 juta di seluruh sistem FY25), tapi penjualan Ingka turun 3 tahun berturut-turut karena IKEA sengaja menurunkan harga. Experience berhasil mendatangkan orang, tapi tidak otomatis menaikkan omzet.
 - **Tumbuh, tapi berisiko tinggi:** RH (Restoration Hardware). Pendapatan +8% menjadi USD 3,44 miliar dengan galeri plus restoran plus membership. Namun belanja modalnya besar dan sahamnya jatuh sekitar 23% setelah laporan Q4.
 - **Indonesia:** AZKO (ex-Ace Hardware) dan Mitra10 tertekan daya beli sepanjang 2025, mulai pulih di 2026. IKEA Indonesia menjadi motor pemulihan HERO, tapi masih dalam fase membangun profitabilitas.
+- **Jepang (pasar jenuh, ditambahkan di tahap 2):** Nitori menaikkan margin laba ke 13,8% meski penjualan turun; Kohnan tumbuh lewat segmen PRO (~29% penjualan); Cainz mengelola mal grup sendiri dengan supermarket sebagai mesin traffic. Polanya: tapak dikelola sebagai pusat perbelanjaan dengan jangkar kebutuhan harian, bukan hanya mengandalkan toko sendiri.
 - **Yang gagal punya pola sama:** Bed Bath & Beyond (2023), At Home (2025), dan Giant Indonesia (2021). Pelanggan tidak punya alasan datang selain harga atau promo, produknya generik dan mudah dibeli online, dan neraca keuangannya lemah.
 
 **Untuk bigbox rumah tangga/furniture**, frekuensi kunjungan rendah tidak harus dilawan dengan memaksa orang datang 12 kali setahun. Kuncinya adalah mengubah ekonomi bisnisnya lewat lima langkah:
@@ -316,7 +318,99 @@
 
 ---
 
-## 5. Pola Lintas Kasus: 8 Tuas Strategi
+## 5. Studi Kasus Tambahan: Bigbox Jepang
+
+> Ditambahkan pada riset tahap 2. Jepang relevan karena kategorinya sama (perkakas, rumah tangga, furnitur, hewan peliharaan), lokasinya serupa (toko besar di pinggir kota, akses mobil), dan pasarnya sudah jenuh. Sebagian pemain juga mengelola pusat perbelanjaan sendiri dengan toko grup sebagai anchor.
+
+### 5.0 Konteks: pasar home center Jepang sudah jenuh
+
+| Indikator | Angka | Sumber |
+|---|---|---|
+| Penjualan home center (statistik METI) | ¥3,39 triliun di 2025 (−0,2%); puncak ¥3,50 triliun di 2020, setelahnya datar | crex-data (mengolah data METI) |
+| Jumlah toko | 4.273 (2016) → 4.476 (2023); estimasi asosiasi 5.020 di akhir FY2024 | Business Insider Japan; crex-data |
+| Konsolidasi | DCM menyerap Keiyo (2024); Nitori mengakuisisi Shimachu; Cainz mengakuisisi Hands (2022); Arclands dan Joyful Honda merger (holding baru Maret 2027) | Rilis perusahaan |
+
+**Artinya:** jumlah toko bertambah tapi pasarnya tidak tumbuh, jadi penjualan per toko tertekan. Pemain Jepang bertahan lewat lima cara: merek sendiri (PB/SPA), pelanggan Pro, kategori sering-beli (barang habis pakai, makanan, hewan peliharaan), format bertingkat, dan **mengelola tapak (site) sebagai pusat perbelanjaan** dengan tenant pelengkap.
+
+### 5.1 Nitori: SPA furnitur yang juga mengelola mal sendiri
+
+**Angka kunci (tahun buku berakhir Maret 2026):**
+- Pendapatan ¥912,2 miliar (−1,8%), tetapi laba usaha ¥125,5 miliar (+6,7%) dengan margin 13,8% (naik dari 12,7%). Laba bersih ¥89,2 miliar (+8,1%).
+- Jumlah toko: Nitori 593, Nitori Deco Home 185 (format kecil, banyak di dalam mal), Shimachu 52.
+- **Shimachu** (home center yang diakuisisi) berbalik dari rugi usaha ¥1,2 miliar menjadi laba ¥7,2 miliar, meski penjualannya turun ke ¥110,2 miliar.
+
+**Apa yang dilakukan:**
+1. **Model SPA:** Nitori merancang, memproduksi, dan menjual sendiri, sehingga marginnya tinggi untuk ukuran ritel furnitur.
+2. **NITORI MALL:** pusat perbelanjaan dengan toko Nitori besar sebagai anchor, ditambah **fashion, barang rumah tangga, restoran, supermarket, dan jasa**. Mitra tenantnya antara lain UNIQLO, GU, ABC-MART, Daiso, dan jaringan supermarket besar. Mal pertama dibuka 2011 di Higashi-Osaka; kini ada 4 (Higashi-Osaka, Sagamihara, Miyazaki, Hirakata).
+3. **NITORI MALL pertama di luar Jepang:** Yuanshan, Taipei, bersama Lihpao Group, direncanakan buka akhir Maret 2027 (3 lantai, ~1.700 ping). Lebih dari 90% merek yang direncanakan berasal dari Jepang. Satu media menyebut target tahun pertama 1 juta pengunjung dan NT$1 miliar (belum terkonfirmasi sumber lain).
+4. **Format bertingkat:** toko besar di pinggir kota, Deco Home di dalam mal pihak lain (misalnya LaLaport), dan toko di pusat kota. Nitori menyebut ini sebagai pergeseran dari sekadar bersaing harga.
+
+**Pelajaran:** pemilik toko anchor yang mengelola mal sendiri **sengaja mengundang tenant luar** yang sering dikunjungi (supermarket, fashion cepat, toko serba ada murah) agar tapaknya ramai. Toko furnitur sendiri tidak cukup untuk menghidupkan mal.
+
+### 5.2 Cainz (Beisia Group): mal grup sendiri, dengan supermarket sebagai mesin traffic
+
+**Angka kunci:**
+- Penjualan ¥573,8 miliar dengan 256 toko (per Februari 2025). Termasuk home center terbesar di Jepang.
+- Bagian dari **Beisia Group** (sekitar 29 perusahaan): supermarket Beisia, Workman (pakaian kerja), Beisia Denki (elektronik), dan Hands. Strukturnya **mirip grup ritel Indonesia yang memiliki banyak merek sendiri**.
+
+**Apa yang dilakukan:**
+1. **Cainz Mall dan Kumimachi Mall:** pusat perbelanjaan lingkungan (*neighborhood SC*) yang dikembangkan grup. Contoh: Kumimachi Mall Kojimata (Maebashi, 2018), lahan ~43.683 m², berisi Cainz, supermarket Beisia, bakery-kafe lokal, apotek Sugi, dan toko serba ¥100 Seria. **Target penjualan mal ¥5 miliar per tahun: Cainz ¥2 miliar, Beisia (supermarket) ¥2,6 miliar.** Supermarket direncanakan menghasilkan omzet lebih besar dari home center-nya. Sebagian Cainz Mall juga memasukkan supermarket di luar grup.
+2. **Kumimachi: toko sebagai "hub kota".** Isinya pasar sayur lokal permanen (*kumimachi marché*), kotak daur ulang (*circular station*), dan **ruang komunitas di mezanin** yang berfungsi seperti balai warga dan tempat evakuasi bencana. Cainz juga bekerja sama resmi dengan pemerintah kota (Yoshikawa, Mobara). Toko Maebashi Akagi Mall (Oktober 2026) dibangun bersebelahan dengan *michi-no-eki* (rest area dan pasar lokal).
+3. **Digital:** aplikasi Cainz dengan *scan & go*, dan pembayaran otomatis di pintu keluar toko generasi baru.
+4. **Pro dan renovasi:** mengakuisisi Daito (Desember 2025) dan Sonitech (bahan bangunan), serta aliansi untuk renovasi sederhana.
+5. **Hands (ex-Tokyu Hands):** diakuisisi 2022. Setelah Cainz menerapkan sistem operasional jaringan tokonya, Hands naik penjualan 3 tahun berturut-turut dan mencetak **laba tertinggi dalam 32 tahun** (FY Februari 2025, basis laba biasa). Penjualannya masih ~70% dari sebelum pandemi, karena beberapa toko ditutup sebelum akuisisi. Ekspansi toko dipercepat mulai 2026.
+
+**Pelajaran:** ini **analog paling dekat dengan mal yang diisi toko grup sendiri**. Cainz tidak mengandalkan home center untuk traffic; jangkar hariannya adalah **supermarket dan apotek**, ditambah fungsi komunitas.
+
+### 5.3 Kohnan: Pro sebagai pilar kedua, plus kategori sering-beli
+
+**Angka kunci (tahun buku berakhir Februari 2026):**
+- Penjualan ¥502,1 miliar (+3,7%); laba usaha ¥22,4 miliar (−10,4%).
+- **Segmen PRO ¥147,7 miliar (+6,2%), sekitar 29% penjualan**, tumbuh lebih cepat dari segmen home center (¥337,8 miliar, +2,0%).
+- Pertumbuhan didorong toko baru, PRO, serta **barang habis pakai harian dan makanan**.
+- 613 toko (Agustus 2024).
+
+**Apa yang dilakukan:**
+1. **Format bertingkat:** home center biasa, Kohnan PRO, toko hibrida PRO + home center, dan toko kecil khusus pro "WORK & TOOL".
+2. **Masuk ke kompleks komersial depan stasiun**, tidak hanya pinggir kota.
+3. **Aliansi:** kepemilikan saham di Allenza Holdings dan aliansi modal dengan Valor Holdings.
+
+**Pelajaran:** kontraktor dan tukang memberi frekuensi kunjungan yang tidak dimiliki pelanggan rumah tangga. Barang habis pakai dan makanan menambah alasan datang mingguan.
+
+### 5.4 Joyful Honda: destinasi regional raksasa dengan anchor pelengkap
+
+**Angka kunci:**
+- Penjualan ¥129,0 miliar (tahun buku berakhir Juni 2025).
+- **Joyhon Park Yoshioka** (Gunma, April 2023): lahan 131.852 m² (~2,8 kali Tokyo Dome), berisi satu toko Joyhon super besar dan **43 toko spesialis**, dengan 2.099 tempat parkir.
+- **Anchor pelengkap:** toko elektronik besar Yamada Denki (gedung terpisah) dan supermarket Japan Meat (satu gedung dengan Joyhon), serta GU (fashion) dan Gindaco (F&B).
+- **Ruang publik:** lapangan rumput yang juga berfungsi sebagai ruang event, dengan *food truck*.
+- Yamada Denki menargetkan **trade area sangat luas** sekitar 13 juta penduduk (4 prefektur), dengan mengandalkan sinergi traffic dengan pusat perbelanjaan ini.
+- Toko Joyhon dibagi 5 zona: Pro, Living Space, Ways of Life, Daily, dan Hobby/Variety.
+- **Merger dengan Arclands** (penjualan ¥341,1 miliar): holding baru Maret 2027, dengan konsep *"Specialty Store Complex-Type Home Center"* dan pertukaran keahlian toko besar serta bisnis hewan peliharaan.
+
+**Pelajaran:** untuk tapak besar, kombinasi **home center + elektronik + supermarket + ruang event** menciptakan destinasi regional. Konsep "kompleks toko spesialis" kini menjadi arah strategi pemain besar Jepang.
+
+### 5.5 Komeri dan DCM (ringkas): format kecil untuk kota kecil, dan konsolidasi
+
+- **Komeri:** pendapatan ¥379,2 miliar (FY Maret 2025, +2,3%). Per Maret 2026 memiliki 1.234 toko: **1.088 toko kecil Hard & Green** (biaya rendah, titik impas rendah, untuk trade area kecil dan petani), 120 PowerCOMERI (besar), dan 24 PRO. Penjualan PRO tumbuh 35% di Q1 FY2025.
+- **DCM:** pendapatan ¥542,3 miliar (FY Februari 2026, hampir datar). Menyerap Keiyo pada 2024 (total ~843 toko) dan mendorong merek sendiri DCM Brand untuk menaikkan margin. Sebagian besar pertumbuhan berasal dari akuisisi, bukan toko lama.
+
+**Pelajaran:** di kota kecil, format kecil berbiaya rendah lebih efisien daripada toko besar. Di pasar jenuh, skala lewat konsolidasi dan merek sendiri menjaga margin.
+
+### 5.6 Ringkasan pelajaran dari Jepang
+
+| Pelajaran | Bukti |
+|---|---|
+| Tapak (site) dikelola sebagai pusat perbelanjaan, dengan **jangkar kebutuhan harian dari luar** | NITORI MALL (supermarket, UNIQLO, Daiso), Kumimachi Mall (supermarket menyumbang target omzet terbesar), Joyhon Park (supermarket, Yamada Denki) |
+| **Pro/B2B** menjadi pilar kedua | Kohnan PRO ~29% penjualan; Komeri PRO +35%; Cainz mengakuisisi Daito |
+| **Barang harian, makanan, dan hewan peliharaan** sebagai mesin frekuensi | Kohnan (consumables dan makanan); Arclands-Joyful Honda (bisnis pet) |
+| **Toko sebagai hub komunitas** | Cainz Kumimachi: pasar lokal, ruang komunitas, kerja sama pemerintah kota |
+| **Format bertingkat** sesuai ukuran kota | Komeri H&G, Kohnan WORK & TOOL, Nitori Deco Home |
+| **Turnaround** toko experience lewat disiplin operasional | Hands: laba tertinggi dalam 32 tahun setelah diakuisisi Cainz |
+
+---
+
+## 6. Pola Lintas Kasus: 8 Tuas Strategi
 
 | Tuas | Costco | Dick's HoS | B&N | IKEA | RH | Home Depot | AZKO/Mitra10 | BBB (gagal) |
 |---|---|---|---|---|---|---|---|---|
@@ -339,9 +433,9 @@
 
 ---
 
-## 6. Playbook: Bigbox Rumah Tangga dengan Frekuensi Kunjungan Rendah
+## 7. Playbook: Bigbox Rumah Tangga dengan Frekuensi Kunjungan Rendah
 
-### 6.1 Ubah cara memandang masalah
+### 7.1 Ubah cara memandang masalah
 
 Kategori furnitur memang jarang dibeli. Rata-rata ada jeda sekitar **4 tahun** antara pembelian furnitur, walaupun 63% konsumen usia 18–34 membeli setidaknya setiap 3 tahun (laporan Cylindo; data lama, dipakai sebagai ilustrasi). Frekuensi rendah itu sendiri **bukan masalah**. Masalahnya ada tiga:
 
@@ -351,13 +445,13 @@ Kategori furnitur memang jarang dibeli. Rata-rata ada jeda sekitar **4 tahun** a
 
 Jadi tujuannya bukan sekadar "menaikkan kunjungan dari 2 menjadi 12 kali setahun". Tujuannya **memaksimalkan nilai seumur hidup per rumah tangga** (*share of home lifetime*) dan **menurunkan biaya per kunjungan yang produktif**.
 
-### 6.2 Lima strategi, masing-masing dengan contoh nyata
+### 7.2 Lima strategi, masing-masing dengan contoh nyata
 
 #### A. Naikkan frekuensi lewat jangkar yang sering dibutuhkan
 | Inisiatif | Contoh nyata | Catatan untuk Indonesia |
 |---|---|---|
 | F&B murah dan khas (restoran, kafe, bakery) | IKEA (bakso Swedia; makanan IKEA Kanada +4,1% saat penjualan ritel −2,5%); Costco (hot dog USD 1,50) | Kemitraan dengan brand kopi lokal; menu khas yang "Instagramable" |
-| Barang habis pakai dan musiman | Costco (bahan makanan, rotasi treasure hunt) | Tanaman, perlengkapan kebersihan, dekorasi Lebaran/Natal/Imlek, back-to-school, perlengkapan kos |
+| Barang habis pakai dan musiman | Costco (bahan makanan, rotasi treasure hunt); Kohnan (consumables dan makanan mendorong pertumbuhan) | Tanaman, perlengkapan kebersihan, dekorasi Lebaran/Natal/Imlek, back-to-school, perlengkapan kos |
 | Kalender kelas/workshop bulanan | Home Depot Kids Workshops (Sabtu pertama tiap bulan, >55 juta anak) | Kelas anak, kelas DIY, merangkai bunga, masak, organisasi rumah |
 | Ruang keluarga dan bermain | IKEA Småland | Area bermain berbayar atau gratis untuk member |
 
@@ -381,7 +475,7 @@ Jadi tujuannya bukan sekadar "menaikkan kunjungan dari 2 menjadi 12 kali setahun
 #### D. Tambahkan segmen yang berfrekuensi tinggi (B2B/Pro)
 | Segmen | Contoh nyata |
 |---|---|
-| Kontraktor, tukang | Home Depot Pro (>USD 90 miliar); Mitra10 (distribusi ~60%) |
+| Kontraktor, tukang | Home Depot Pro (>USD 90 miliar); Mitra10 (distribusi ~60%); Kohnan PRO (~29% penjualan) |
 | Desainer interior, arsitek | RH To The Trade |
 | Hospitality (hotel, villa, restoran, coworking) | RH Hospitality |
 | Developer properti, operator kos dan apartemen | *Peluang khas Indonesia*: paket isi unit (*fit-out*) untuk rumah atau apartemen baru dan kos |
@@ -389,12 +483,12 @@ Jadi tujuannya bukan sekadar "menaikkan kunjungan dari 2 menjadi 12 kali setahun
 #### E. Rasionalisasi ruang dan ekonomi toko
 | Inisiatif | Contoh nyata |
 |---|---|
-| Format kecil dan *planning studio* di pusat kota | IKEA city store dan compact store; AZKO Neka |
+| Format kecil dan *planning studio* di pusat kota | IKEA city store dan compact store; AZKO Neka; Komeri Hard & Green; Nitori Deco Home |
 | Toko sebagai showroom plus fulfillment (stok di gudang, toko untuk pengalaman) | Omnichannel IKEA (Shopee 2025), Home Depot (beli online, ambil di toko) |
-| Toko sebagai platform: shop-in-shop, sewa ruang ke F&B dan olahraga, retail media | RH (hospitality); mal Indonesia ditopang tenant olahraga dan kesehatan |
+| Toko sebagai platform: shop-in-shop, sewa ruang ke F&B dan olahraga, retail media | RH (hospitality); mal Indonesia ditopang tenant olahraga dan kesehatan; NITORI MALL dan Cainz Kumimachi Mall (supermarket, apotek, fashion sebagai tenant) |
 | Fasilitas bisa disewa (event, kelas, ulang tahun) | Dick's House of Sport |
 
-### 6.3 Merancang "third place" yang menghasilkan penjualan (bukan rojali)
+### 7.3 Merancang "third place" yang menghasilkan penjualan (bukan rojali)
 
 Prinsip desainnya:
 1. **Ruang sosial yang memakai produk sendiri.** Kafe yang mebel dan peralatan makannya dijual, dengan label harga atau QR code. Pengunjung yang nongkrong sedang "uji pakai".
@@ -403,7 +497,7 @@ Prinsip desainnya:
 4. **Biaya ditanggung mitra.** Kafe dioperasikan mitra F&B dengan bagi hasil, dan kelas disponsori brand pemasok.
 5. **Ukur konversi, bukan hanya kunjungan.** Pantau % peserta kelas atau pengunjung kafe yang bertransaksi dalam 30 hari.
 
-### 6.4 KPI yang disarankan
+### 7.4 KPI yang disarankan
 
 | Dimensi | KPI |
 |---|---|
@@ -414,7 +508,7 @@ Prinsip desainnya:
 | Experience | Penetrasi F&B (% pengunjung yang membeli F&B); peserta kelas per bulan; NPS |
 | Ekonomi ruang | Penjualan per m² (termasuk pendapatan sewa dan mitra); kontribusi online yang dipenuhi dari toko |
 
-### 6.5 Roadmap bertahap (ilustrasi)
+### 7.5 Roadmap bertahap (ilustrasi)
 
 | Fase | Fokus | Contoh langkah |
 |---|---|---|
@@ -424,7 +518,7 @@ Prinsip desainnya:
 
 ---
 
-## 7. Risiko, Jebakan, dan Batasan Data
+## 8. Risiko, Jebakan, dan Batasan Data
 
 **Jebakan yang sering terjadi:**
 - **Experience mahal tanpa konversi.** RH sangat padat modal, dan mal Indonesia mengalami fenomena rojali. Experience harus diuji dalam skala kecil dan diukur.
@@ -439,11 +533,11 @@ Prinsip desainnya:
 - Angka "30% pelanggan IKEA datang khusus untuk makan" berasal dari 2016–2017.
 - Sebagian survei konsumen (Lightspeed, Westfield, survei Indonesia) disponsori industri atau memakai sampel kecil.
 - Angka keuangan sebagian emiten Indonesia (ACES, CSAP, HERO) berbeda tipis antarmedia. Laporan ini memakai angka yang paling konsisten; untuk keputusan formal, verifikasi ke laporan keuangan di IDX.
-- Penilaian pada matriks bab 5 adalah penilaian kualitatif penulis.
+- Penilaian pada matriks bab 6 adalah penilaian kualitatif penulis.
 
 ---
 
-## 8. Sumber
+## 9. Sumber
 
 ### Perilaku konsumen dan third place
 - Morning Consult: [Experience Economy Consumer Research (2025)](https://pro.morningconsult.com/analysis/experience-economy-consumer-research)
@@ -524,6 +618,14 @@ Prinsip desainnya:
 - CNBC Indonesia: [2021 banyak ritel bertumbangan, Giant tutup selamanya](https://www.cnbcindonesia.com/news/20211227180833-4-302449/2021-banyak-ritel-bertumbangan-giant-tutup-selamanya-di-ri)
 - Detik: [Alasan kenapa Giant tutup permanen](https://finance.detik.com/berita-ekonomi-bisnis/d-5667265/sudah-tahu-ini-alasan-kenapa-giant-tutup-permanen)
 - Bisnis.com: [Bos HERO: penutupan Giant tidak diputuskan dalam semalam](https://market.bisnis.com/read/20210525/192/1397980/bos-hero-penutupan-giant-tidak-diputuskan-dalam-semalam)
+
+### Bigbox Jepang
+- Pasar: [crex-data, Home center market size](https://www.crex-data.com/industry/retail/home-center/market-size) · [Business Insider Japan](https://www.businessinsider.jp/article/293560/) · [Kohnan, Topik & ranking industri (2025)](https://www.hc-kohnan.com/wprnw/wp-content/uploads/2025/11/トピックス、業界ランキング.pdf)
+- Nitori: [Quartr, Nitori FY2025 (Q4) summary](https://quartr.com/events/nitori-holdings-co-ltd-9843-q4-2025_F3is89TW) · [MarketScreener, Nitori results presentation](https://www.marketscreener.com/news/nitori-e-ae--ce7f5bddda81f722) · [NOWnews, NITORI MALL Taiwan](https://www.nownews.com/news/6864643) · [GVM, NITORI MALL Yuanshan 2027](https://city.gvm.com.tw/article/132828) · [Business Weekly Taiwan](https://www.businessweekly.com.tw/business/indep/1006947) · [Newswitch, Nitori ke format pusat kota](https://newswitch.jp/p/8378)
+- Cainz: [Commercepick, penjualan dan jumlah toko Cainz](https://www.commercepick.com/archives/62650) · [ITmedia, Beisia Group](https://www.itmedia.co.jp/business/spv/2012/24/news038_6.html) · [Ryutsuu, Kumimachi Mall target ¥5 miliar](https://www.ryutsuu.biz/store/k062649.html) · [Walkerplus, konsep Kumimachi](https://www.walkerplus.com/article/1096067/) · [Netshop Impress, kerja sama Yoshikawa](https://netshop.impress.co.jp/r/prtimes/items/000000582.000008255) · [Commercepick, akuisisi Daito](https://www.commercepick.com/?p=81797) · [DIY International, toko generasi baru](https://www.diyinternational.com/content/news/2026/01/05/plus/cainz-opens-next-generation-store.html) · [Ryutsuu, Hands laba tertinggi 32 tahun](https://www.ryutsuu.biz/strategy/s012143.html)
+- Kohnan: [FY2025 3rd Quarter Results](https://www.hc-kohnan.com/files/eng/profile/2026/01/FY2025_3rd_Quarter_Results.pdf) · [JapanIR, financial summary FY ended Feb 2026](https://japanir.jp/en/company/company-7516/ir/7516-20260413-02_wp_financial_summary) · [Kohnan, strategi format (2024)](https://hc-kohnan.com/wprnw/wp-content/uploads/2024/11/業態戦略.pdf)
+- Joyful Honda / Arclands: [Ryutsuu, Joyhon Park Yoshioka](https://www.ryutsuu.biz/report/p042643.html) · [BCN Retail](https://www.bcnretail.com/topics_detail9/20230410_323840.html) · [Ryutsuu, Yamada Denki trade area 13 juta](https://www.ryutsuu.biz/report/p041441.html) · [Arclands-Joyful Honda management integration](https://japanir.jp/en/company/company-9842/ir/9842-20260414-01_wp_m_and_a_alliance/) · [SEC Form CB, Joyful Honda](https://www.sec.gov/Archives/edgar/data/0002125205/000094787126000435/ss6181518_ex9901.htm)
+- Komeri & DCM: [FilingReader, Komeri FY2025](https://filingreader.com/news-wire/tokyo/2025-04-22/komeris-fiscal-year-2025-profits-hold-steady-amidst-flat-growth) · [FilingReader, Komeri Q1](https://filingreader.com/news-wire/tokyo/2025-07-22/komeri-reports-strong-first-quarter-results) · [Envalith, Komeri](https://envalith.com/en/companies/8218/overview) · [StockAnalysis, DCM](https://stockanalysis.com/quote/tyo/3050/financials/) · [the-shashi, DCM-Keiyo](https://the-shashi.com/en/tse/3050/decisions/keiyo-acquisition-2024/)
 
 ### Frekuensi pembelian furnitur
 - Cylindo: [The profile of a modern furniture shopper](https://resources.cylindo.com/hubfs/library/report/the-profile-of-a-modern-furniture-shopper.pdf)
